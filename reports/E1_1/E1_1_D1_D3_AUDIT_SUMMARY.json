@@ -1,0 +1,141 @@
+{
+  "D1": {
+    "mode": "live_raw_ghalogs",
+    "n_checked": 558704,
+    "n_missing_created_at": 0,
+    "n_missing_updated_at": 0,
+    "n_non_utc_z": 0,
+    "n_timestamp_inversions": 14,
+    "inversions_by_split": {
+      "test": 14
+    },
+    "quarantine_excluded_from_history": 14,
+    "quarantine_retained_as_target": 14,
+    "status": "PASS"
+  },
+  "D2": {
+    "n_manifest_rows": 558704,
+    "n_active_repos_total": 28644,
+    "label_counts": {
+      "success_0": 471901,
+      "failure_1": 86803
+    },
+    "track_a_split_counts": {
+      "train": 198615,
+      "val": 141258,
+      "test": 218831
+    },
+    "track_a_cross_split_shas": 0,
+    "track_b_oof_rows": 198615,
+    "track_b_repos_total": 18465,
+    "track_b_md5_mismatches": 0,
+    "track_b_cross_fold_repos": 0,
+    "track_b_cross_fold_shas": 6815,
+    "track_b_runs_in_cross_fold_shas": 24679,
+    "track_b_clean_refit_rows": 173936,
+    "track_b_dual_class_repos": 7635,
+    "track_b_single_all_success_repos": 9817,
+    "track_b_single_all_failure_repos": 1013,
+    "oof_matches_manifest_train_ids": true,
+    "status": "PASS"
+  },
+  "D3": {
+    "per_fold": {
+      "0": {
+        "n_runs": 39822,
+        "n_failures": 6815,
+        "fail_rate": 0.17113655768168348,
+        "ap_B1": 0.5632222620317588,
+        "ap_B2": 0.2382118734587325,
+        "ap_B3": 0.4761519522932162,
+        "roc_B1": 0.8178095039801356,
+        "roc_B2": 0.6145863143239074,
+        "roc_B3": 0.7924445115924076
+      },
+      "1": {
+        "n_runs": 39003,
+        "n_failures": 6862,
+        "fail_rate": 0.17593518447298925,
+        "ap_B1": 0.5692682412188652,
+        "ap_B2": 0.24683819449574743,
+        "ap_B3": 0.47193903040500446,
+        "roc_B1": 0.8239352368708444,
+        "roc_B2": 0.6248001929635114,
+        "roc_B3": 0.7902499203564852
+      },
+      "2": {
+        "n_runs": 39301,
+        "n_failures": 7130,
+        "fail_rate": 0.1814203200936363,
+        "ap_B1": 0.5786090761073356,
+        "ap_B2": 0.24520783431792004,
+        "ap_B3": 0.4933709971331422,
+        "roc_B1": 0.8181688834686558,
+        "roc_B2": 0.5967536794852786,
+        "roc_B3": 0.7913765688375534
+      },
+      "3": {
+        "n_runs": 40481,
+        "n_failures": 7276,
+        "fail_rate": 0.17973864282008845,
+        "ap_B1": 0.5803030656960617,
+        "ap_B2": 0.23687677460820622,
+        "ap_B3": 0.4912053529758498,
+        "roc_B1": 0.8223824416416619,
+        "roc_B2": 0.6142325702718523,
+        "roc_B3": 0.7942554225466784
+      },
+      "4": {
+        "n_runs": 40008,
+        "n_failures": 6674,
+        "fail_rate": 0.16681663667266547,
+        "ap_B1": 0.5560116634454283,
+        "ap_B2": 0.21925565276282255,
+        "ap_B3": 0.47268795183677165,
+        "roc_B1": 0.8172973519852349,
+        "roc_B2": 0.6061863576932837,
+        "roc_B3": 0.790770283635382
+      }
+    },
+    "mean_fold_ap_5_folds": {
+      "B1": 0.5694828616998899,
+      "B2": 0.23727806592868578,
+      "B3": 0.4810710569287968
+    },
+    "pooled_oof_all_18465": {
+      "B1": {
+        "ap": 0.5696356655496113,
+        "roc": 0.8198639590850766
+      },
+      "B2": {
+        "ap": 0.23481374868901878,
+        "roc": 0.6111426040438604
+      },
+      "B3": {
+        "ap": 0.5126139959130047,
+        "roc": 0.7900615786960768
+      }
+    },
+    "pooled_oof_dual_7635": {
+      "B1": {
+        "ap": 0.5891754649836712,
+        "roc": 0.7895990920244249
+      },
+      "B2": {
+        "ap": 0.30419769773158956,
+        "roc": 0.5887306351383542
+      },
+      "B3": {
+        "ap": 0.5426861592772579,
+        "roc": 0.7647572606354919
+      }
+    },
+    "per_project_macro_dual_7635": {
+      "B1": 0.5457237409809544,
+      "B2": 0.4927802774970071,
+      "B3": 0.46998513130824277
+    },
+    "n_dual_repos": 7635,
+    "n_dual_runs": 123366
+  }
+}

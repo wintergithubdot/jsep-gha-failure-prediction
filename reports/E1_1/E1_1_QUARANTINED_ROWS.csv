@@ -1,0 +1,15 @@
+id,repo,wf,sha,split,fold,y,created,updated
+aiortc/aioquic_.github/workflows/tests.yml_831_1,aiortc/aioquic,.github/workflows/tests.yml,c88f38c65d1602516d5933a64d60a2cc627639ae,test,4,0,2023-11-05T09:41:01Z,2023-11-05T09:05:54Z
+aiortc/aioquic_.github/workflows/tests.yml_833_1,aiortc/aioquic,.github/workflows/tests.yml,c88f38c65d1602516d5933a64d60a2cc627639ae,test,4,0,2023-11-05T09:45:23Z,2023-11-05T09:26:42Z
+an-tao/trantor_.github/workflows/cmake.yml_686_1,an-tao/trantor,.github/workflows/cmake.yml,f754e1caa2ce58d2457a2aab107bb6f8cec7f79e,test,4,0,2023-11-05T09:57:22Z,2023-11-05T09:05:20Z
+cocoa-xu/evision_.github/workflows/linux-x86_64.yml_711_1,cocoa-xu/evision,.github/workflows/linux-x86_64.yml,48cf5fa34cc720aadcc4b08624dc8b92f73f29fb,test,1,0,2023-11-05T09:31:48Z,2023-11-05T09:10:55Z
+cocoa-xu/evision_.github/workflows/windows-x86_64.yml_493_1,cocoa-xu/evision,.github/workflows/windows-x86_64.yml,48cf5fa34cc720aadcc4b08624dc8b92f73f29fb,test,1,0,2023-11-05T09:31:48Z,2023-11-05T09:14:53Z
+inducer/loopy_.github/workflows/ci.yml_3008_1,inducer/loopy,.github/workflows/ci.yml,ace864692b1d25a5d5a87f6ead1dfbe7241ac5ea,test,2,0,2023-11-05T09:53:37Z,2023-11-05T09:42:50Z
+ja2-stracciatella/ja2-stracciatella_.github/workflows/github-ci.yml_2651_1,ja2-stracciatella/ja2-stracciatella,.github/workflows/github-ci.yml,61938e179a4233209727a96be79c7cb8043fe2b3,test,2,0,2023-11-05T09:55:15Z,2023-11-05T09:21:08Z
+msasikanth/twine_.github/workflows/android_prod_release.yml_75_1,msasikanth/twine,.github/workflows/android_prod_release.yml,22240ba36bece7136bbf9f7c24fba88e14018b6d,test,3,0,2023-11-05T09:57:45Z,2023-11-05T09:04:12Z
+msasikanth/twine_.github/workflows/ios_prod_release.yml_54_1,msasikanth/twine,.github/workflows/ios_prod_release.yml,22240ba36bece7136bbf9f7c24fba88e14018b6d,test,3,0,2023-11-05T09:57:45Z,2023-11-05T09:35:08Z
+opencv/cvat_.github/workflows/publish-artifacts.yml_1_1,opencv/cvat,.github/workflows/publish-artifacts.yml,621de37221eeda5584a8141be84b57d3f63c09d4,test,3,0,2023-11-05T09:50:13Z,2023-11-05T09:01:29Z
+py-why/dowhy_.github/workflows/docs-ci.yml_447_1,py-why/dowhy,.github/workflows/docs-ci.yml,37d7af2cbe08deca36b079962962fa49b07a95f1,test,2,0,2023-11-05T09:20:09Z,2023-11-05T09:06:00Z
+redis-rs/redis-rs_.github/workflows/rust.yml_1290_1,redis-rs/redis-rs,.github/workflows/rust.yml,8d2e4c24a79886eb101cb68047998b980062bb77,test,3,0,2023-11-05T09:44:51Z,2023-11-05T09:19:37Z
+redis-rs/redis-rs_.github/workflows/rust.yml_1291_1,redis-rs/redis-rs,.github/workflows/rust.yml,bc3aeb4db3285fddc863388784ce1d8ca65d1353,test,3,1,2023-11-05T09:45:38Z,2023-11-05T09:18:52Z
+tekartik/sembast.dart_.github/workflows/run_ci.yml_416_1,tekartik/sembast.dart,.github/workflows/run_ci.yml,98a7535f01320d14aca7436ca1c935891a59ec29,test,2,0,2023-11-05T09:32:04Z,2023-11-05T09:00:50Z
